@@ -1,0 +1,5 @@
+{
+  "name": "Hyperbola Visualizer",
+  "description": "Interactive animation of a hyperbola with asymptotes, visualizing the relationship between the equation and the graph.",
+  "requestFramePermissions": []
+}
